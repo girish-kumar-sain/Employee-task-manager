@@ -12,3 +12,6 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+.title-font {
+  font-family: 'Orbitron', sans-serif;
+}
